@@ -225,7 +225,7 @@ export function WordPool({ initialWords, currentUserId }: { initialWords: Word[]
                       <>
                         <button 
                           onClick={(e) => startEdit(e, w.id, w.canonical_meaning)}
-                          className="p-2 text-zinc-400 opacity-0 group-hover:opacity-100 hover:text-blue-600 hover:bg-blue-50 dark:hover:bg-blue-900/30 rounded-lg transition-all"
+                          className="p-2 text-zinc-400 sm:opacity-0 sm:group-hover:opacity-100 hover:text-blue-600 hover:bg-blue-50 dark:hover:bg-blue-900/30 rounded-lg transition-all"
                           title="Edit meaning"
                         >
                           <Edit2 className="w-4 h-4" />
@@ -233,7 +233,7 @@ export function WordPool({ initialWords, currentUserId }: { initialWords: Word[]
                         <button 
                           onClick={(e) => handleDelete(e, w.id)}
                           disabled={isDeletingId === w.id}
-                          className="p-2 text-zinc-400 opacity-0 group-hover:opacity-100 hover:text-red-600 hover:bg-red-50 dark:hover:bg-red-900/30 rounded-lg transition-all disabled:opacity-50"
+                          className="p-2 text-zinc-400 sm:opacity-0 sm:group-hover:opacity-100 hover:text-red-600 hover:bg-red-50 dark:hover:bg-red-900/30 rounded-lg transition-all disabled:opacity-50"
                           title="Delete word"
                         >
                           {isDeletingId === w.id ? <Loader2 className="w-4 h-4 animate-spin" /> : <Trash2 className="w-4 h-4" />}
